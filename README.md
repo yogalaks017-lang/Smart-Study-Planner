@@ -94,10 +94,22 @@ The following prompts were used while building and checking the project:
 3. "Update the dashboard to show today's completed sessions versus total sessions and completed minutes."
    - Verified the frontend production build and checked the dashboard API response against today's session data.
 
+## Postman API checks
+
+Import `postman/Smart-Study-Planner.postman_collection.json` into Postman and run the collection in order. It creates a uniquely named test account and exercises registration, login, authentication, dashboard, and study-session CRUD. The collection uses the local API by default; change `baseUrl` for a deployed API.
+
+## Screenshots
+
+- Login: `screenshots/01-login.png`
+- Add session: `screenshots/02-add-session.png`
+- Daily progress: `screenshots/03-dashboard-progress.png`
+- Edit session: `screenshots/04-edit-session.png`
+- Due and overdue reminders: `screenshots/05-reminders.png`
+
 ## Submission checklist
 
-- [ ] Push the `client` and `server` folders to a GitHub repository.
+- [x] Push the `client` and `server` folders to a public GitHub repository.
 - [ ] Deploy the API and frontend, and configure MongoDB Atlas and production environment variables.
-- [ ] Test all API endpoints in Postman.
-- [ ] Add 4–6 screenshots of the login, dashboard, add-session form, and progress summary.
+- [ ] Run the Postman collection and save the test results.
+- [x] Add 4–6 screenshots of the login, dashboard, add-session form, and progress summary.
 - [ ] Create a dedicated demo account for reviewers and share its credentials securely with the submission.
