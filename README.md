@@ -113,3 +113,7 @@ Import `postman/Smart-Study-Planner.postman_collection.json` into Postman and ru
 - [ ] Run the Postman collection and save the test results.
 - [x] Add 4–6 screenshots of the login, dashboard, add-session form, and progress summary.
 - [ ] Create a dedicated demo account for reviewers and share its credentials securely with the submission.
+
+## Local demo recording
+
+Deployment was intentionally skipped; this recording is included instead: [Watch the demo](demo/smart-study-planner-local-demo.webm).
